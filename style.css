@@ -37,6 +37,12 @@ body {
   font-style: 18px;
 }
 
+/* Muda a cor do item do menu ao passar o mouse */
+.cabecalho-menu-item:hover {
+  color: #ddba9d;
+  cursor: pointer;
+}
+
 .conteudo {
     border-top: 0.4px  solid #FFF2E7;
     border-bottom: 48px;
@@ -61,6 +67,7 @@ body {
     font-size: 64px;
     color: #FFF2E7;
 }
+
 
 .conteudo-principal-escritorio-subtitulo {
     font-family: "Sarala", sans-serif;
@@ -95,6 +102,12 @@ body {
   font-size: 24px;
 }
 
+/* Muda fundo e texto do botão ao passar o mouse */
+.conteudo-principal-escritorio-botão:hover {
+    background-color: #ddba9d;
+    color: #FFF2E7;
+}
+
 .conteudo-principal-imagem{
    height: 430px; 
 }
@@ -120,6 +133,13 @@ font-family: "Sarala", sans-serif;
   color: #FFF2E7;
   font-weight: 300;
   font-size: 18px;
+  /* Espaço interno em todos os lados de cada parágrafo */
+  padding: 10px 10px 10px 10px;
+}
+
+/* Espaço extra só na última linha da seção secundária */
+.conteudo-secundario-paragrafo:last-child {
+    padding-bottom: 24px;
 }
 
 .rodape{
